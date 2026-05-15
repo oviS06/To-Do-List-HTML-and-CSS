@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List App</title>
+    <link rel="stylesheet" href="./To Do List App_files/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="img">
+            <img src="./To Do List App_files/clock.jpeg" width="250px" height="200px">
+            <img src="./To Do List App_files/1.jpeg" width="250px" height="200px">
+            <img src="./To Do List App_files/3.jpeg" width="250px" height="200px">
+            <img src="./To Do List App_files/4.jpeg" width="240px" height="200px">  
+            <img src="./To Do List App_files/7.jpeg" width="240px" height="200px">
+            <img src="./To Do List App_files/9.png" width="245px" height="200px">
+        </div>
+        <div class="todo-app">
+            <h2>To-Do List <img src="./To Do List App_files/icon1.png" width="70"></h2>
+            <br>
+            <div class="row">
+                <input type="text" id="input-box" placeholder="Add your text">
+                <button onclick="addTask()">Add</button>
+            </div>
+            <ul id="list-container">
+                <!--<li class="checked">Task 1</li>
+                <li>Task 2</li>
+                <li>Task 3</li>-->
+            </ul>
+        </div>
+        <div class="im">
+            <img src="./To Do List App_files/2.jpeg" width="250px" height="200px">
+            <img src="./To Do List App_files/6.jpeg" width="250px" height="200px">
+            <img src="./To Do List App_files/5.jpg" width="250px" height="200px">
+            <img src="./To Do List App_files/8.jpg" width="240px" height="200px">
+            <img src="./To Do List App_files/10.jpeg" width="240px" height="200px">
+            <img src="./To Do List App_files/11.jpeg" width="245px" height="200px">
+        </div>
+        
+    </div>
+<script src="./To Do List App_files/script.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
